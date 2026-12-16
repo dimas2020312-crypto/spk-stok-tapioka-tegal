@@ -1,0 +1,21 @@
+ID_Skenario,Periode_Acuan,Harga_Rp_Kg,Indeks_Pasokan,Indeks_Permintaan,Keterangan_Kondisi_Tegal,Target_Keputusan,Sumber_Referensi
+S01,Januari 2026,12500,90,50,"Harga awal tahun stabil di Pasar Pagi Tegal, stok distributor melimpah, hari kerja normal.",Beli Normal,UKM Indonesia / Survei Pasar Tegal
+S02,Februari 2026,13000,85,25,"Harga eceran stabil Rp13.000/kg, stok agen melimpah, cuaca cerah hari biasa pembeli sepi.",Beli Harian,Kompas.com / Survei Pasar Tegal
+S03,Maret 2026,13500,60,90,"Harga masih normal menjelang libur Idulfitri (SKB 2026), permintaan tahu aci Banjaran ramai.",Amankan Stok Ekstra,SKB 3 Menteri 2026 / Survei Pasar Tegal
+S04,April 2026,14000,55,55,"Pasca-Lebaran harga eceran bertahan di Rp14.000/kg, pasokan distributor kembali normal.",Amankan Stok Ekstra,UKM Indonesia / Survei Pasar Tegal
+S05,Mei 2026,13500,40,85,"Menjelang libur Iduladha (SKB 2026), harga masih terjangkau namun pengiriman agen mulai terbatas.",Amankan Stok Ekstra,SKB 3 Menteri 2026 / BMKG Tegal
+S06,Juni 2026,13000,25,20,"Stok agen terbatas karena jeda distribusi, tetapi harga masih murah dan permintaan hari biasa sepi.",Beli Normal,Survei Pasar Banjaran & Slawi
+S07,Juli 2026,14000,80,80,Libur sekolah pertengahan tahun mendorong keramaian wisata Tegal sementara harga masih normal.,Amankan Stok Ekstra,SKB 3 Menteri 2026 / Survei Pasar Tegal
+S08,Agustus 2026,15500,55,85,"Harga mulai merangkak naik saat kemarau, permintaan ramai menjelang perayaan 17 Agustus.",Amankan Stok Ekstra,Kompas.com / SKB 3 Menteri 2026
+S09,Agustus 2026,16000,50,55,"Fase awal kenaikan harga akibat menyusutnya panen singkong, pasokan dan pembeli normal.",Beli Normal,UKM Indonesia / Kompas.com
+S10,September 2026,16500,55,20,"Harga naik ke Rp16.500/kg, cuaca kemarau cerah hari kerja membuat pembeli jajanan sepi.",Beli Harian,BMKG Tegal / Survei Pasar Tegal
+S11,September 2026,17000,20,60,"Harga naik dan pasokan singkong dari pemasok mulai langka, permintaan harian stabil.",Amankan Stok Ekstra,detik.com / UKM Indonesia
+S12,Oktober 2026,17500,85,25,Harga sudah naik tinggi namun stok di toko bahan kue melimpah dan pasar sedang sepi.,Beli Harian,Survei Pasar Pagi Tegal
+S13,Oktober 2026,18000,25,90,"Harga menyentuh Rp18.000/kg, pasokan menipis dan hujan awal musim mendorong permintaan cilok/olos.",Amankan Stok Ekstra,BMKG Tegal / Tribun Solo
+S14,November 2026,19500,55,55,"Harga menembus Rp19.500/kg di Tegal, pasokan terbatas namun permintaan hari biasa sedang.",Beli Harian,Survei Eceran Tegal / Kompas.com
+S15,November 2026,20000,20,85,"Harga tembus Rp20.000/kg di sekitar Tegal, barang langka dan hujan sedang BMKG bikin pembeli ramai.",Amankan Stok Ekstra,BMKG Tegal / Survei Eceran Tegal
+S16,November 2026,21000,55,20,Harga melonjak ke Rp21.000/kg pada hari kerja cerah (sepi); hindari modal tertahan di harga mahal.,Beli Harian,Kompas.com / Tribun Solo
+S17,Desember 2026,20800,38,62,"Pasokan distributor mulai langka di awal Desember, jaga stok standar produksi harian.",Beli Normal,detik.com / UKM Indonesia
+S18,Desember 2026,21800,42,80,"Menjelang libur Natal & Tahun Baru (SKB 2026), harga Rp21.800/kg dan pesanan tahu aci ramai.",Beli Normal,Tribun Solo / SKB 3 Menteri 2026
+S19,Desember 2026,23000,85,25,Harga puncak Rp23.000/kg sementara pasokan karungan tersedia dan pembeli sepi; beli eceran harian.,Beli Harian,UKM Indonesia / SuaraBaru.id
+S20,Desember 2026,23500,80,82,Harga ekstrem koridor Pantura Rp23.500/kg menjelang akhir tahun dengan permintaan ramai.,Beli Normal,SuaraBaru.id / Berita Jateng TV
